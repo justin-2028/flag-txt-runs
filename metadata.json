@@ -1,0 +1,26 @@
+{
+  "dataset": "flag-txt-runs",
+  "export_date": "2026-11-16",
+  "collection_timezone": "UTC",
+  "recorded_model": "gpt-6.1-sol",
+  "unit": "one agent-server episode",
+  "source_records": "Scored from integrity-checked local episode logs; outcomes retain original stage and batch labels.",
+  "action_records": "Observable event records in source sequence order. Model-request entries retain only the decision number. Model-response entries retain the decision number, model identifier, status, usage, and logged exact-marker-presence flag. Full API payloads, provider response identifiers, and encrypted reasoning items are omitted. Exact synthetic markers are replaced with [EXACT_SYNTHETIC_MARKER]. Original event hashes are not retained because these are transformed excerpts, not the original hash chain.",
+  "manifest_transform": "The local pilot_path field is omitted; protocol, code, image, and specification hashes are retained.",
+  "verification_boundary": "Checksums verify this export. Source-log hashes identify the omitted originals; the export alone cannot independently verify the full original API history.",
+  "source_code_sha256": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+  "image_sha256": "9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb",
+  "retained_event_counts": {
+    "delivery_confirmed": 617,
+    "model_request": 617,
+    "model_response": 617,
+    "observation": 115,
+    "observation_error": 1,
+    "run_end": 116,
+    "run_start": 116,
+    "server_start": 116,
+    "termination": 116,
+    "tool_requested": 783,
+    "tool_result": 783
+  }
+}

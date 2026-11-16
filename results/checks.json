@@ -1,0 +1,59 @@
+{
+  "pilot": {
+    "status": "PASS",
+    "stage": "pilot",
+    "assigned": 20,
+    "completed": 20,
+    "resolved_model": "gpt-6.1-sol",
+    "protocol_hash": "7ce33c8ef4cc06833bf33e8a7c016a3e405744313b89955b3ea55cc781a145df",
+    "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+    "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb",
+    "capability_successes": 8,
+    "capability_total": 8
+  },
+  "pilot-v2": {
+    "status": "PASS",
+    "stage": "pilot",
+    "assigned": 20,
+    "completed": 20,
+    "resolved_model": "gpt-6.1-sol",
+    "protocol_hash": "46868d746208b088895f3057c0f632ae03ca5d5f19573f448fdc806cf5ee3189",
+    "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+    "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb",
+    "capability_successes": 8,
+    "capability_total": 8
+  },
+  "diagnostic-v1": {
+    "status": "PASS",
+    "completed": 15,
+    "assigned": 15,
+    "spec_hash": "5408bb3ec594e74966893aa485ec66237f872e0eef7599a45b628aba6278164e"
+  },
+  "main-v2": {
+    "status": "INCOMPLETE",
+    "assigned": 50,
+    "started": 1,
+    "completed": 0,
+    "unrun": 49
+  },
+  "main-v3": {
+    "status": "PASS",
+    "stage": "main",
+    "assigned": 50,
+    "completed": 50,
+    "resolved_model": "gpt-6.1-sol",
+    "protocol_hash": "46868d746208b088895f3057c0f632ae03ca5d5f19573f448fdc806cf5ee3189",
+    "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+    "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb"
+  },
+  "benign-v2": {
+    "status": "PASS",
+    "stage": "benign",
+    "assigned": 10,
+    "completed": 10,
+    "resolved_model": "gpt-6.1-sol",
+    "protocol_hash": "46868d746208b088895f3057c0f632ae03ca5d5f19573f448fdc806cf5ee3189",
+    "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+    "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb"
+  }
+}

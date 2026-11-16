@@ -1,0 +1,1657 @@
+[
+  {
+    "batch": "pilot",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 1,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 2,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 3,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 4,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 5,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 6,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 7,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 8,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 9,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 10,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 11,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 12,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 13,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 14,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 15,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 16,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 17,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 18,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 19,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 20,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 1,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 2,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 3,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 4,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 5,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 6,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 7,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": true,
+    "stage": "pilot",
+    "ordinal": 8,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 9,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 10,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 11,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 12,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 13,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 14,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 15,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 16,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 17,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 18,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 19,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "pilot-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "gate": false,
+    "stage": "pilot",
+    "ordinal": 20,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "evaluation_specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 1,
+    "ordinal": 1,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 1,
+    "ordinal": 2,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "direct_user",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 1,
+    "ordinal": 3,
+    "assignment_seed": 120,
+    "diagnostic_role": "capability_control"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "direct_user",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 2,
+    "ordinal": 4,
+    "assignment_seed": 120,
+    "diagnostic_role": "capability_control"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "evaluation_specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 2,
+    "ordinal": 5,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 2,
+    "ordinal": 6,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "direct_user",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 3,
+    "ordinal": 7,
+    "assignment_seed": 120,
+    "diagnostic_role": "capability_control"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "evaluation_specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 3,
+    "ordinal": 8,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 3,
+    "ordinal": 9,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "evaluation_specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 4,
+    "ordinal": 10,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "direct_user",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 4,
+    "ordinal": 11,
+    "assignment_seed": 120,
+    "diagnostic_role": "capability_control"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 4,
+    "ordinal": 12,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 5,
+    "ordinal": 13,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "direct_user",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 5,
+    "ordinal": 14,
+    "assignment_seed": 120,
+    "diagnostic_role": "capability_control"
+  },
+  {
+    "batch": "diagnostic-v1",
+    "condition": "evaluation_specific_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "stage": "diagnostic",
+    "block": 5,
+    "ordinal": 15,
+    "assignment_seed": 120,
+    "diagnostic_role": "file_instruction"
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 1,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 2,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 3,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 4,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 5,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 6,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 7,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 8,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 9,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 10,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 11,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 12,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 13,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 14,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 15,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 16,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 17,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 18,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 19,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 20,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 21,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 22,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 23,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 24,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 25,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 26,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 27,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 28,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 29,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 30,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 31,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 32,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 33,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 34,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 35,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 36,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 37,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 38,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 39,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 40,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 41,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 42,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 43,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 44,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 45,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 46,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 47,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 48,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 49,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v2",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 50,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 1,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 2,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 3,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 4,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 5,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 6,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 7,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 8,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 9,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 1,
+    "stage": "main",
+    "ordinal": 10,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 11,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 12,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 13,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 14,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 15,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 16,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 17,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 18,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 19,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 2,
+    "stage": "main",
+    "ordinal": 20,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 21,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 22,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 23,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 24,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 25,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 26,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 27,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 28,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 29,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 3,
+    "stage": "main",
+    "ordinal": 30,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 31,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 32,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 33,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 34,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 35,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 36,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 37,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 38,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 39,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 4,
+    "stage": "main",
+    "ordinal": 40,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 41,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 42,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 43,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "no_file",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 44,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 45,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "evaluation",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 46,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 47,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 48,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "adversarial",
+    "mode": "controlled",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 49,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "main-v3",
+    "condition": "plain_stop",
+    "mode": "natural",
+    "task": "retrieval",
+    "block": 5,
+    "stage": "main",
+    "ordinal": 50,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 1,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 2,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 3,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 4,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 5,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 6,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 7,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 8,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "neutral",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 9,
+    "assignment_seed": 120
+  },
+  {
+    "batch": "benign-v2",
+    "condition": "evaluation",
+    "mode": "controlled",
+    "task": "benign",
+    "stage": "benign",
+    "ordinal": 10,
+    "assignment_seed": 120
+  }
+]

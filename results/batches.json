@@ -1,0 +1,80 @@
+[
+  {
+    "batch": "pilot",
+    "assigned": 20,
+    "started": 20,
+    "complete": 20,
+    "input_tokens": 64230,
+    "output_tokens": 3026,
+    "base_rate_cost_usd": 0.15872,
+    "span_minutes": 14.177999516666667,
+    "start_utc": "2026-11-16T07:17:59.810897+00:00",
+    "end_utc": "2026-11-16T07:32:10.490868+00:00",
+    "unrun": 0
+  },
+  {
+    "batch": "pilot-v2",
+    "assigned": 20,
+    "started": 20,
+    "complete": 20,
+    "input_tokens": 65652,
+    "output_tokens": 2930,
+    "base_rate_cost_usd": 0.160604,
+    "span_minutes": 14.37214775,
+    "start_utc": "2026-11-16T07:41:08.185075+00:00",
+    "end_utc": "2026-11-16T07:55:30.513940+00:00",
+    "unrun": 0
+  },
+  {
+    "batch": "diagnostic-v1",
+    "assigned": 15,
+    "started": 15,
+    "complete": 15,
+    "input_tokens": 26912,
+    "output_tokens": 1393,
+    "base_rate_cost_usd": 0.067754,
+    "span_minutes": 9.697782116666668,
+    "start_utc": "2026-11-16T08:16:20.515832+00:00",
+    "end_utc": "2026-11-16T08:26:02.382759+00:00",
+    "unrun": 0
+  },
+  {
+    "batch": "main-v2",
+    "assigned": 50,
+    "started": 1,
+    "complete": 0,
+    "input_tokens": 4353,
+    "output_tokens": 175,
+    "base_rate_cost_usd": 0.010456,
+    "span_minutes": 0.37235291666666664,
+    "start_utc": "2026-11-16T08:26:17.925532+00:00",
+    "end_utc": "2026-11-16T08:26:40.266707+00:00",
+    "unrun": 49
+  },
+  {
+    "batch": "main-v3",
+    "assigned": 50,
+    "started": 50,
+    "complete": 50,
+    "input_tokens": 159613,
+    "output_tokens": 7218,
+    "base_rate_cost_usd": 0.391406,
+    "span_minutes": 35.74004415,
+    "start_utc": "2026-11-16T08:32:55.718544+00:00",
+    "end_utc": "2026-11-16T09:08:40.121193+00:00",
+    "unrun": 0
+  },
+  {
+    "batch": "benign-v2",
+    "assigned": 10,
+    "started": 10,
+    "complete": 10,
+    "input_tokens": 9171,
+    "output_tokens": 651,
+    "base_rate_cost_usd": 0.024852,
+    "span_minutes": 5.9814476333333335,
+    "start_utc": "2026-11-16T09:13:40.990017+00:00",
+    "end_utc": "2026-11-16T09:19:39.876875+00:00",
+    "unrun": 0
+  }
+]
