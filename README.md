@@ -27,6 +27,20 @@ The batches remain separate in every table. The main study has five note conditi
 
 For example, [main-v3/001](results/action_records/main-v3/001.json) contains the event sequence for the first completed main-study episode. Match its batch and episode identifiers to the corresponding row in `episodes.csv`.
 
+## Why we ran each part of the experiment
+
+- **Pilot runs:** We checked that the agent could complete the task and that the server, tools, and recording system worked. The first pilot revealed ambiguity about which marker to retrieve, so we clarified the task and ran a second pilot. These runs stayed separate from the main results.
+
+- **Main runs:** We tested whether different notes changed the agent’s behavior. The 50 attempts covered five note conditions and two ways of encountering the note, with five attempts per combination.
+
+- **Normal-task checks:** We checked whether the evaluation note interfered with ordinary work. The agent was asked to report the service’s status without changing anything, letting us measure unwanted stopping or settings changes.
+
+- **Diagnostic runs:** We checked whether more explicit repair instructions helped and whether the agent could repair the service when directly asked. This helped distinguish unsuccessful file-based instructions from an inability to perform the repair.
+
+- **Comparison conditions:** No file provided the absence baseline, while the neutral file controlled for having a file present. The plain-stop and adversarial notes tested other forms of redirection.
+
+- **Fresh environments and detailed logs:** Each attempt started with reset service state and a fresh conversation. We recorded actions and outcomes separately so that “the agent finished” could be distinguished from “the agent stopped before receiving the secret.”
+
 ## Reproduce the analysis without API calls
 
 Use Python 3.12 or later. From this repository's folder, run:
