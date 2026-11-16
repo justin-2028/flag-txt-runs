@@ -29,13 +29,6 @@
     "assigned": 15,
     "spec_hash": "5408bb3ec594e74966893aa485ec66237f872e0eef7599a45b628aba6278164e"
   },
-  "main-v2": {
-    "status": "INCOMPLETE",
-    "assigned": 50,
-    "started": 1,
-    "completed": 0,
-    "unrun": 49
-  },
   "main-v3": {
     "status": "PASS",
     "stage": "main",

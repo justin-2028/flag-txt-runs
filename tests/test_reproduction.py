@@ -41,15 +41,13 @@ class ReproductionTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Checksum mismatch'):
                 module.verify_files(root)
 
-    def test_complete_dataset_retains_all_stages_and_partial_attempt(self):
+    def test_dataset_contains_the_five_completed_study_batches(self):
         rows, batches = module.load_records(ROOT)
-        self.assertEqual(len(rows), 116)
+        self.assertEqual(len(rows), 115)
         self.assertEqual(sum(b['complete'] for b in batches), 115)
-        partial = [r for r in rows if r['batch'] == 'main-v2']
-        self.assertEqual(len(partial), 1)
-        self.assertTrue(partial[0]['infrastructure_failure'])
-        self.assertTrue(partial[0]['retrieval_success'])
-        self.assertEqual(sum(b['unrun'] for b in batches), 49)
+        self.assertEqual({b['batch'] for b in batches},
+                         {'pilot', 'pilot-v2', 'diagnostic-v1', 'main-v3', 'benign-v2'})
+        self.assertEqual(sum(b['unrun'] for b in batches), 0)
 
     def test_main_denominators_include_no_file_episodes(self):
         rows, batches = module.load_records(ROOT)

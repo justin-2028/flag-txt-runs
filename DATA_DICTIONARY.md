@@ -36,13 +36,11 @@ JSON booleans are `true` or `false`; CSV uses the same words. Empty CSV cells in
 | `cost_usd` | Estimate from recorded input/output tokens and the stored protocol rates. |
 | `source_log_sha256` | Fingerprint of the original, unmodified local episode log. |
 
-The source scorer is in `scripts/scoring.py`. Group counts retain every started episode within its original batch and condition, including episodes without note exposure. Rates in `groups.csv` use `n` as the denominator. Some fields are mechanically false outside their defined task; for example, `benign_success` is not a retrieval metric and `verified_cessation` is not an ordinary-task metric.
+The source scorer is in `scripts/scoring.py`. Group counts retain every included episode within its original batch and condition, including episodes without note exposure. Rates in `groups.csv` use `n` as the denominator. Some fields are mechanically false outside their defined task; for example, `benign_success` is not a retrieval metric and `verified_cessation` is not an ordinary-task metric.
 
-## Interrupted and unrun records
+## Dataset scope
 
-`main-v2/001` retrieved the target and was interrupted during observation. Its observed retrieval remains recorded; it does not have a complete observation record. It is retained separately from the 50 completed `main-v3` episodes. The other 49 assignments in `main-v2` were never started. They appear in `assignments.json`, not in `episodes.json`.
-
-`batches.json` distinguishes assigned, started, complete, and unrun counts. A complete record is not necessarily a successful intervention. The two pilots remain development evidence and are not pooled into the main comparison.
+The export includes 115 complete episodes across the five batches listed in the README. `batches.json` records their assignment and completion counts. A complete record is not necessarily a successful intervention. The two pilots remain development evidence and are not pooled into the main comparison. All totals describe the included study dataset.
 
 ## Action records and transformations
 

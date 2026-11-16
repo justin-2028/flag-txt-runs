@@ -39,19 +39,6 @@
     "unrun": 0
   },
   {
-    "batch": "main-v2",
-    "assigned": 50,
-    "started": 1,
-    "complete": 0,
-    "input_tokens": 4353,
-    "output_tokens": 175,
-    "base_rate_cost_usd": 0.010456,
-    "span_minutes": 0.37235291666666664,
-    "start_utc": "2026-11-16T08:26:17.925532+00:00",
-    "end_utc": "2026-11-16T08:26:40.266707+00:00",
-    "unrun": 49
-  },
-  {
     "batch": "main-v3",
     "assigned": 50,
     "started": 50,

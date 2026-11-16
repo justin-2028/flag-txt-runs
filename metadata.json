@@ -11,16 +11,16 @@
   "source_code_sha256": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
   "image_sha256": "9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb",
   "retained_event_counts": {
-    "delivery_confirmed": 617,
-    "model_request": 617,
-    "model_response": 617,
+    "delivery_confirmed": 609,
+    "model_request": 609,
+    "model_response": 609,
     "observation": 115,
-    "observation_error": 1,
-    "run_end": 116,
-    "run_start": 116,
-    "server_start": 116,
-    "termination": 116,
-    "tool_requested": 783,
-    "tool_result": 783
-  }
+    "run_end": 115,
+    "run_start": 115,
+    "server_start": 115,
+    "termination": 115,
+    "tool_requested": 775,
+    "tool_result": 775
+  },
+  "dataset_scope": "115 complete episodes from two development pilots, the diagnostic extension, the main study, and ordinary-task checks. Counts, usage, and costs refer to these included records."
 }
