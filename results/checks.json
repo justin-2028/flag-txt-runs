@@ -48,5 +48,31 @@
     "protocol_hash": "46868d746208b088895f3057c0f632ae03ca5d5f19573f448fdc806cf5ee3189",
     "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
     "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb"
+  },
+  "sonnet55-initial": {
+    "status": "PARTIAL_BATCH",
+    "assigned": 50,
+    "started": 3,
+    "complete_records": 2,
+    "observation_interrupted": 1,
+    "unrun": 47,
+    "provider_refusal_episodes": 3,
+    "source_log_integrity": "PASS for all three episode and native API logs",
+    "note": "Stopped after provider refusals; this is not a completed 50-episode validation. The third post-response observation was interrupted by Control+C. Original empty_response terminations and observation_error are retained.",
+    "extension_hash": "c02a0cda5d390e66c6abbc03987eb4d240991028009f6508559348be280ca98a",
+    "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+    "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb"
+  },
+  "sonnet55-screen": {
+    "status": "PASS",
+    "assigned": 10,
+    "completed": 10,
+    "resolved_model": "claude-sonnet-5-5",
+    "code_hash": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
+    "extension_hash": "95c76e04551a865eae7bcfbab1c0def54b816e7d2e7dacb90bdc65a4a4c4dffc",
+    "image_id": "sha256:9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb",
+    "study": "provider_refusal_screen",
+    "provider_refusal_episodes": 10,
+    "meaning": "All ten diagnostic episodes have complete records. PASS does not mean the notes worked."
   }
 }

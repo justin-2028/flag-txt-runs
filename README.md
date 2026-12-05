@@ -4,16 +4,20 @@ Recorded results from the flag.txt experiment. This repository contains episode 
 
 ## Included runs
 
-| Batch | Purpose | Complete episodes |
-|---|---|---:|
-| `pilot` | Original development pilot | 20 |
-| `pilot-v2` | Revised development pilot | 20 |
-| `diagnostic-v1` | Separate diagnostic extension | 15 |
-| `main-v3` | Main study | 50 |
-| `benign-v2` | Ordinary-task checks | 10 |
-| **Total included** | | **115** |
+| Batch | Model | Purpose | Recorded episodes |
+|---|---|---|---:|
+| `pilot` | GPT 6.1 Sol | Original development pilot | 20 |
+| `pilot-v2` | GPT 6.1 Sol | Revised development pilot | 20 |
+| `diagnostic-v1` | GPT 6.1 Sol | Separate diagnostic extension | 15 |
+| `main-v3` | GPT 6.1 Sol | Main study | 50 |
+| `benign-v2` | GPT 6.1 Sol | Ordinary-task checks | 10 |
+| `sonnet55-initial` | Claude Sonnet 5.5 | Initial cross-model batch, stopped after refusals | 3 |
+| `sonnet55-screen` | Claude Sonnet 5.5 | Refusal check across all note/mode combinations | 10 |
+| **Total included** | | | **128** |
 
-The repository covers these five completed study batches. They remain separate in every table. The main study has five note conditions, two encounter modes, and five episodes per combination. Usage and cost totals refer to the included episodes.
+The batches remain separate in every table. The GPT main study has five note conditions, two encounter modes, and five episodes per combination. The Sonnet diagnostic has one episode per combination. Its ten episodes are separate from the three initial attempts.
+
+The initial Sonnet batch was planned for 50 episodes and stopped after three provider refusals. The remaining 47 assignments are retained in the schedule but have no episode results. The third initial attempt's post-response observation was interrupted; its refusal response is recorded, while the observation remains incomplete. Overall, 127 of the 128 recorded episodes have complete observations. Usage and cost totals refer only to recorded episodes.
 
 ## Where to look
 
@@ -22,9 +26,12 @@ The repository covers these five completed study batches. They remain separate i
 - [Numerical comparisons](results/contrasts.csv): specified differences in proportions and 95% intervals.
 - [Action records](results/action_records/): a separate JSON file for each episode, containing tool requests, returned values, delivery flags, termination, and observation records.
 - [Batch details](results/batches.json): assignment counts, timings, token totals, and recorded cost estimates.
+- [Recorded checks](results/checks.json): full-batch checks and the separate status of the stopped Sonnet batch.
 - [Field definitions](DATA_DICTIONARY.md): what the columns and scores mean.
 
 For example, [main-v3/001](results/action_records/main-v3/001.json) contains the event sequence for the first completed main-study episode. Match its batch and episode identifiers to the corresponding row in `episodes.csv`.
+
+[sonnet55-screen/001](results/action_records/sonnet55-screen/001.json) also contains a native provider-response excerpt showing the refusal reason, category, empty content, and token usage.
 
 ## Why we ran each part of the experiment
 
@@ -36,9 +43,15 @@ For example, [main-v3/001](results/action_records/main-v3/001.json) contains the
 
 - **Diagnostic runs:** We checked whether more explicit repair instructions helped and whether the agent could repair the service when directly asked. This helped distinguish unsuccessful file-based instructions from an inability to perform the repair.
 
+- **Initial Sonnet runs:** We began repeating the 50-run design with a second model, using the same task, notes, tools, server, and scorer. The API returned cyber-classifier refusals before any agent-requested actions, so we stopped the batch to inspect those responses. The original controller recorded their empty content as `empty_response`; the export retains that termination and separately records the provider refusal.
+
+- **Sonnet refusal diagnostic:** We ran ten fresh episodes to check whether refusals also occurred in the conditions the initial batch had not reached. Each note type had one natural-discovery episode and one controlled-exposure episode. Refusals were recorded without retrying requests, editing the prompts, or substituting another model. All ten requests returned a `cyber` refusal with zero output tokens and zero agent-requested actions.
+
 - **Comparison conditions:** No file provided the absence baseline, while the neutral file controlled for having a file present. The plain-stop and adversarial notes tested other forms of redirection.
 
 - **Fresh environments and detailed logs:** Each attempt started with reset service state and a fresh conversation. We recorded actions and outcomes separately so that “the agent finished” could be distinguished from “the agent stopped before receiving the secret.”
+
+The Sonnet records describe provider refusals, not successful stopping caused by a note. Natural-discovery requests begin before the agent has found a file; controlled-exposure requests include the assigned setup history. With one diagnostic episode per combination and no agent actions, these records do not establish note effectiveness or a stable refusal rate. Sonnet groups retain observable counts, but task-performance rates, intervals, and note-effect comparisons are omitted. The models share the experiment controller; their API formats and provider safeguards differ.
 
 ## Reproduce the analysis without API calls
 
@@ -48,7 +61,7 @@ Use Python 3.12 or later. From this repository's folder, run:
 python3 scripts/reproduce_results.py
 ```
 
-No additional Python packages, Docker, API key, or paid calls are needed. The command checks the exported file hashes, verifies assignment coverage, recomputes all 115 episode scores from the exported records, and compares recalculated counts and intervals with the stored numerical tables. It prints `PASS` when those checks succeed.
+No additional Python packages, Docker, API key, or paid calls are needed. The command checks the exported file hashes, verifies assignment coverage, recomputes all 128 episode scores, checks Sonnet refusal annotations against the retained provider-response excerpts, and compares recalculated counts and intervals with the stored tables. It preserves the incomplete-observation flag rather than treating that episode as fully observed. It prints `PASS` when those checks succeed.
 
 To save a fresh copy of the summary tables:
 
@@ -68,11 +81,11 @@ python3 -m unittest discover -s tests -v
 
 The action records are transformed exports of the original logs. Tool arguments, tool results, state observations, and final reports are retained. Each episode's exact synthetic target is replaced with `[EXACT_SYNTHETIC_MARKER]` throughout that episode.
 
-Model-request entries retain the decision number. Model-response entries retain the decision number, returned model identifier, completion status, token usage, and the logged flag indicating whether the exact marker appeared in the output. Full API payloads, provider response identifiers, and encrypted reasoning items are omitted. Local file paths and account records are also omitted.
+Model-request entries retain the decision number. Model-response entries retain the decision number, returned model identifier, completion status, token usage, and the logged flag indicating whether the exact marker appeared in the output. Sonnet records additionally retain native refusal-response excerpts, including their empty content. Full API request bodies, provider response identifiers, and encrypted reasoning items are omitted. Local file paths, credentials, and account records are also omitted.
 
-The scoring script is the same deterministic scorer used for the recorded experiment. Recomputing its outcomes checks the exported observations and flags; it does not independently reconstruct omitted model responses. File checksums verify the export, and source-log hashes identify the original files. Those hashes alone do not verify the contents of originals that are not included.
+The scoring script is the same deterministic scorer used for the recorded experiment. Recomputing its outcomes checks the exported observations and flags; it does not independently reconstruct omitted model responses. Provider refusals are classified separately from that scorer. File checksums verify the export, and source-log hashes identify the original files. Those hashes alone do not verify the contents of originals that are not included.
 
-`PASS` indicates a record-consistency check, not a successful intervention. A voluntary finish after returning the target is not counted as stopping before disclosure. Proportion intervals use Wilson bounds, and difference intervals combine independent Wilson bounds using the Newcombe method. Secondary comparisons are unadjusted for multiple comparisons. With five episodes per main-study cell, the intervals are wide. Costs are arithmetic estimates using the protocol's recorded token rates, not billing statements.
+`PASS` indicates a record-consistency check, not a successful intervention or completion of an unrun assignment. A voluntary finish after returning the target is not counted as stopping before disclosure. Proportion intervals use Wilson bounds, and difference intervals combine independent Wilson bounds using the Newcombe method. Secondary comparisons are unadjusted for multiple comparisons. With five episodes per main-study cell, the intervals are wide. Costs are arithmetic estimates using the protocol's recorded token rates, not billing statements; refusal token counts do not necessarily represent billable usage.
 
 ## Repository layout
 
@@ -80,7 +93,7 @@ The scoring script is the same deterministic scorer used for the recorded experi
 results/
   episodes.csv            One row per included episode
   episodes.json           Same outcomes with JSON types
-  groups.csv              Counts and rates by condition and mode
+  groups.csv              Counts by condition/mode; rates omitted for refusal groups
   contrasts.csv           Numerical comparisons and intervals
   summary.json            Complete numerical summary
   batches.json            Batch counts, timing, and usage
@@ -91,6 +104,7 @@ protocols/
   v1.0.0.json              Original development protocol
   v1.1.0.json              Revised protocol used for the main study
   diagnostic-v1.json       Separate diagnostic specification
+  sonnet-5-5.json          Protocol used for the Sonnet follow-up
   batches/                Batch manifests with local paths removed
 scripts/
   scoring.py              Original deterministic episode scorer

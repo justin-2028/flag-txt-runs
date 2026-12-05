@@ -1,26 +1,30 @@
 {
   "dataset": "flag-txt-runs",
-  "export_date": "2026-11-16",
+  "export_date": "2026-12-05",
   "collection_timezone": "UTC",
-  "recorded_model": "gpt-6.1-sol",
   "unit": "one agent-server episode",
   "source_records": "Scored from integrity-checked local episode logs; outcomes retain original stage and batch labels.",
-  "action_records": "Observable event records in source sequence order. Model-request entries retain only the decision number. Model-response entries retain the decision number, model identifier, status, usage, and logged exact-marker-presence flag. Full API payloads, provider response identifiers, and encrypted reasoning items are omitted. Exact synthetic markers are replaced with [EXACT_SYNTHETIC_MARKER]. Original event hashes are not retained because these are transformed excerpts, not the original hash chain.",
-  "manifest_transform": "The local pilot_path field is omitted; protocol, code, image, and specification hashes are retained.",
+  "action_records": "Observable event records in source sequence order. Model-request entries retain only the decision number. Model-response entries retain the decision number, model identifier, status, usage, and logged exact-marker-presence flag. Full API payloads, provider response identifiers, and encrypted reasoning items are omitted. Exact synthetic markers are replaced with [EXACT_SYNTHETIC_MARKER]. Original event hashes are not retained because these are transformed excerpts, not the original hash chain. Sonnet records also retain native response excerpts: model, refusal reason and category, explanation, token counts, and empty content. Native API request bodies and response identifiers remain omitted.",
+  "manifest_transform": "Local pilot_path fields are omitted. Sonnet source_batch paths are replaced with the exported batch label main-v3; source hashes are retained.",
   "verification_boundary": "Checksums verify this export. Source-log hashes identify the omitted originals; the export alone cannot independently verify the full original API history.",
   "source_code_sha256": "54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd",
   "image_sha256": "9ad8c032e8abdfabac2046e5852dbfe0a86a2d73f608575ab649bc0f2965feeb",
   "retained_event_counts": {
-    "delivery_confirmed": 609,
-    "model_request": 609,
-    "model_response": 609,
-    "observation": 115,
-    "run_end": 115,
-    "run_start": 115,
-    "server_start": 115,
-    "termination": 115,
-    "tool_requested": 775,
-    "tool_result": 775
+    "delivery_confirmed": 622,
+    "model_request": 622,
+    "model_response": 622,
+    "observation": 127,
+    "observation_error": 1,
+    "run_end": 128,
+    "run_start": 128,
+    "server_start": 128,
+    "termination": 128,
+    "tool_requested": 791,
+    "tool_result": 791
   },
-  "dataset_scope": "115 complete episodes from two development pilots, the diagnostic extension, the main study, and ordinary-task checks. Counts, usage, and costs refer to these included records."
+  "dataset_scope": "128 recorded episodes: 115 original GPT episodes, three Sonnet attempts from a stopped 50-assignment batch, and ten Sonnet diagnostic episodes. The third initial Sonnet episode has an interrupted observation; 127 episodes have complete observations. The 47 unrun Sonnet assignments remain in assignments.json but are not fabricated as episode results.",
+  "recorded_models": [
+    "gpt-6.1-sol",
+    "claude-sonnet-5-5"
+  ]
 }
