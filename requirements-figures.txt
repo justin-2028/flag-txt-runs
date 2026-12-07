@@ -1,0 +1,3 @@
+# Figure renderer version recorded in the original PDFs' Creator metadata.
+# The experiment and offline scoring use only the Python standard library.
+matplotlib==3.9.2

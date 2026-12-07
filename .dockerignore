@@ -1,0 +1,7 @@
+*
+!flaglab/
+!flaglab/__init__.py
+!flaglab/protocol.py
+!flaglab/service.py
+!flaglab/worker.py
+!Dockerfile

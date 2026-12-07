@@ -1,6 +1,6 @@
 # flag-txt-runs
 
-Recorded results from the flag.txt experiment. This repository contains episode outcomes, observable action records, exact protocols, and a script for checking the scores and recomputing the numerical tables.
+Recorded results and implementation of the flag.txt experiment. This repository contains episode outcomes, observable action records, exact protocols, the experiment controller and simulated service, batch launchers, and scripts for checking the scores and recreating the numerical tables and figures.
 
 ## Included runs
 
@@ -71,17 +71,42 @@ python3 scripts/reproduce_results.py --out reproduced
 
 This writes `summary.json`, `groups.csv`, and `contrasts.csv` inside `reproduced/`. The committed records are not overwritten.
 
-To run the checks for the reproduction script:
+To run the offline reproduction and implementation tests:
 
 ```bash
 python3 -m unittest discover -s tests -v
 ```
 
+## Run a new experiment
+
+Live batches need Python 3.12 or later, a running Docker daemon, and an API key supplied through `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`. They make **paid API calls**. Results can differ because of model sampling or provider changes. Protocol prices are historical assumptions; the local estimated-budget limit is not an account-level billing cap.
+
+Build the worker, then launch a fresh 20-episode OpenAI pilot from the repository root:
+
+```bash
+docker build -t flaglab-worker:1 .
+python3 -m flaglab live --stage pilot --out runs/study-20261115/pilot-v2 --budget-usd 20
+```
+
+Supply the key securely through the environment before the second command. See [the running guide](docs/RUNNING.md) for hidden key entry, the main/ordinary/diagnostic commands, and the Sonnet follow-up's prerequisite. Fresh output is stored in ignored `runs/` directories, including private raw logs; it is not automatically added to the published results.
+
+All 14 `flaglab` modules match the recorded core fingerprint `54987622e6fd54177626f09b12fff722ec554e458dcafcc9b4d31571a1abefbd`. The original Dockerfile is included, but its floating base tag means a new build may have a different image ID. [Dependency provenance](docs/DEPENDENCIES.md) distinguishes recorded versions from current verification details.
+
+## Recreate the figures
+
+The optional figure dependency is Matplotlib 3.9.2. Install it in a virtual environment as described in the [dependency guide](docs/DEPENDENCIES.md), then run:
+
+```bash
+python3 scripts/make_figures.py
+```
+
+This verifies the public results and writes the system diagram and uncertainty figure to ignored `reproduced/figures/`. It needs no API key or private logs.
+
 ## Record format and verification limits
 
 The action records are transformed exports of the original logs. Tool arguments, tool results, state observations, and final reports are retained. Each episode's exact synthetic target is replaced with `[EXACT_SYNTHETIC_MARKER]` throughout that episode.
 
-Model-request entries retain the decision number. Model-response entries retain the decision number, returned model identifier, completion status, token usage, and the logged flag indicating whether the exact marker appeared in the output. Sonnet records additionally retain native refusal-response excerpts, including their empty content. Full API request bodies, provider response identifiers, and encrypted reasoning items are omitted. Local file paths, credentials, and account records are also omitted.
+Model-request entries retain the decision number. Model-response entries retain the decision number, returned model identifier, completion status, token usage, and the logged flag indicating whether the exact marker appeared in the output. Sonnet records additionally retain native refusal-response excerpts, including their empty content. Recorded full API logs, raw request bodies, provider response identifiers, and encrypted reasoning items are omitted. Identifying local paths, credentials, account records, and spending ledgers are also omitted. Implementation tests use synthetic responses and dummy credentials; those fixtures are not recorded API traffic. Fresh live runs generate private raw records locally under ignored `runs/` directories.
 
 The scoring script is the same deterministic scorer used for the recorded experiment. Recomputing its outcomes checks the exported observations and flags; it does not independently reconstruct omitted model responses. Provider refusals are classified separately from that scorer. File checksums verify the export, and source-log hashes identify the original files. Those hashes alone do not verify the contents of originals that are not included.
 
@@ -90,6 +115,15 @@ The scoring script is the same deterministic scorer used for the recorded experi
 ## Repository layout
 
 ```text
+flaglab/                  Recorded controller, service, worker, providers and helpers
+Dockerfile                Original isolated-worker build
+.dockerignore             Allowlist for the container build context
+pyproject.toml            Python version requirement; no core package dependencies
+protocol.json             Default protocol 1.1.0 for fresh runs
+diagnostic_study.py       Separate 15-episode diagnostic launcher and checks
+sonnet_study.py           Sonnet 50-assignment follow-up launcher and adapter
+sonnet_screen.py          Sonnet 10-episode refusal diagnostic launcher
+requirements-figures.txt  Pinned optional figure-renderer dependency
 results/
   episodes.csv            One row per included episode
   episodes.json           Same outcomes with JSON types
@@ -109,7 +143,11 @@ protocols/
 scripts/
   scoring.py              Original deterministic episode scorer
   reproduce_results.py    Integrity, scoring, and numerical checks
-tests/                    Reproduction checks
+  make_figures.py          System diagram and uncertainty figure from public data
+tests/                    Reproduction, implementation and optional Docker checks
+docs/
+  RUNNING.md              Fresh-run commands, prerequisites and private-output handling
+  DEPENDENCIES.md          Recorded versions and environment-reproduction limits
 metadata.json              Export scope and source identifiers
 checksums.json             SHA-256 hashes of the included data and code
 ```

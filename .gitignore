@@ -5,3 +5,10 @@ __pycache__/
 .env.*
 .DS_Store
 reproduced/
+
+# Fresh live runs contain private API exchanges, markers and spending estimates.
+runs/
+tmp/
+.local/
+*.sqlite
+*.sqlite-*
